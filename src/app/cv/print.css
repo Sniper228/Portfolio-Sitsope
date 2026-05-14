@@ -1,0 +1,47 @@
+/* Impression A4 — PDF via « Enregistrer au format PDF » du navigateur */
+@page {
+  size: A4;
+  margin: 10mm 12mm;
+}
+
+@media print {
+  html,
+  body {
+    height: auto !important;
+    background: #fff !important;
+    print-color-adjust: exact;
+    -webkit-print-color-adjust: exact;
+  }
+
+  .grain {
+    display: none !important;
+  }
+
+  .cv-print-hide {
+    display: none !important;
+  }
+
+  .cv-two-col > div {
+    flex-direction: row !important;
+    align-items: stretch !important;
+  }
+
+  .cv-root {
+    box-shadow: none !important;
+    border: none !important;
+    max-width: none !important;
+    padding: 0 !important;
+    margin: 0 !important;
+    font-size: 10.5pt !important;
+    line-height: 1.35 !important;
+  }
+
+  .cv-avoid-break {
+    break-inside: avoid;
+    page-break-inside: avoid;
+  }
+
+  .cv-sidebar {
+    break-inside: avoid;
+  }
+}
